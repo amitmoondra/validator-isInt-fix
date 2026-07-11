@@ -1,0 +1,13 @@
+{
+  "name": "validator-isint-fix",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Reproduction, fix, and tests for a range-check defect in validator.js isInt()",
+  "scripts": {
+    "repro": "node reproduce-bug.mjs",
+    "demo": "node demo-fix.mjs",
+    "test": "node --test"
+  },
+  "license": "MIT"
+}
